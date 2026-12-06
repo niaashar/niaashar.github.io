@@ -93,10 +93,10 @@
 .event-text__link { color: var(--accent); text-underline-offset: 3px; }
 .event-text__paragraph--last { margin-bottom: 0; }
 
-@media (max-width: 900px) {
+@media (max-width: @screen-tablet) {
   .event-text__content { grid-template-columns: 1fr; }
 }
-@media (max-width: 640px) {
+@media (max-width: @screen-mobile) {
   .event-pp { padding: 10px; }
   .event-pp__dialog { max-height: calc(100vh - 20px); padding: 40px 20px 24px; }
   .event-pp__form { grid-template-columns: 1fr; gap: 15px; }
