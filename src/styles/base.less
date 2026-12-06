@@ -289,3 +289,42 @@ h1 { color: red; }
   .events-list__inner, .event-detail__inner { padding-top: 50px; padding-bottom: 70px; }
 }
 
+
+/* Шапка по макетам 1920, 1340, 768 и 320. */
+.header { background: #e5e5e5; border: 0; position: relative; z-index: 20; }
+.header__inner { min-height: 147px; max-width: 1334px; padding: 0; flex-wrap: nowrap; justify-content: space-between; gap: 30px; }
+.header__logo { position: relative; align-self: flex-start; width: 147px; height: 147px; min-height: 0; padding: 0; align-items: center; justify-content: center; font-size: 30px; background: #1f1f1f; }
+.header__logo-second { position: absolute; right: -56px; bottom: 12px; width: 120px; padding: 5px 0; text-align: center; font-size: 28px; background: #bc3324; }
+.header__nav { margin: 0 auto; }
+.header__list { flex-wrap: nowrap; gap: 50px; }
+.header__link { font-size: 18px; }
+.header__actions { display: flex; align-items: center; gap: 48px; }
+.header__login { width: 128px; height: 52px; padding: 0; font: inherit; border: 1px solid #1f1f1f; }
+.header__login-icon, .header__menu { display: none; }
+@media (max-width: 1394px) {
+  .header__inner { padding: 0 40px; min-height: 111px; }
+  .header__logo { width: 111px; height: 111px; font-size: 25px; }
+  .header__logo-second { width: 91px; right: -41px; bottom: 10px; font-size: 24px; }
+  .header__list { gap: 36px; }
+  .header__link { font-size: 16px; }
+}
+@media (max-width: @screen-tablet) {
+  .header__inner { padding: 0 30px; gap: 0; }
+  .header__actions { gap: 48px; }
+  .header__login { width: 24px; height: 24px; border: 0; margin: 0; }
+  .header__login-text { display: none; }
+  .header__login-icon { display: block; }
+  .header__menu { display: flex; width: 24px; height: 24px; flex-direction: column; justify-content: center; gap: 5px; padding: 2px; border: 0; background: transparent; cursor: pointer; }
+  .header__menu-line { display: block; width: 20px; height: 2px; background: #1f1f1f; }
+  .header__nav { display: none; position: absolute; top: 100%; left: 0; width: 100%; min-height: calc(100vh - 111px); background: #e5e5e5; padding: 100px 30px 40px; margin: 0; }
+  .header--menu-open .header__nav { display: block; }
+  .header__list { flex-direction: column; align-items: flex-start; gap: 40px; }
+  .header__link { font-size: 18px; }
+}
+@media (max-width: @screen-mobile) {
+  .header__inner { min-height: 70px; padding: 0 20px 0 0; }
+  .header__logo { width: 70px; height: 70px; font-size: 16px; }
+  .header__logo-second { width: 57px; right: -26px; bottom: 7px; padding: 3px 0; font-size: 15px; }
+  .header__actions { gap: 28px; }
+  .header__nav { min-height: calc(100vh - 70px); padding: 76px 20px 30px; }
+}
