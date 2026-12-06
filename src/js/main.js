@@ -1,6 +1,22 @@
 /* Lenni Art, задание 1.6: учебные формы без серверной отправки. */
 (() => {
   const page = document.body;
+  const header = document.querySelector('.header');
+  const menu = document.querySelector('.header__menu');
+  function closeMenu() {
+    header?.classList.remove('header--menu-open');
+    menu?.setAttribute('aria-expanded', 'false');
+  }
+  menu?.addEventListener('click', () => {
+    const open = header.classList.toggle('header--menu-open');
+    menu.setAttribute('aria-expanded', String(open));
+  });
+  header?.querySelectorAll('.header__link').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeMenu();
+  });
+  window.matchMedia('(min-width: 901px)').addEventListener('change', closeMenu);
+
   const modal = document.getElementById('event-pp');
   let previousFocus = null;
 
