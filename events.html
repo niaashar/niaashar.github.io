@@ -1,175 +1,153 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Мероприятия — Lenni Art</title>
-  <link rel="stylesheet" href="styles/styles.css">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Мероприятия — Lenni Art</title><link rel="stylesheet" href="styles/styles.css">
 </head>
 <body class="page">
-<header class="header page__header"><div class="header__inner">
-<a aria-label="Lenni Art — на главную" class="header__logo" href="index.html"><span class="header__logo-first">LENNI</span><span class="header__logo-second">ART</span></a>
-<nav aria-label="Основная навигация" class="header__nav">
-<ul class="header__list">
-<li class="header__item"><a class="header__link" href="events.html">Мероприятия</a></li>
-<li class="header__item"><a class="header__link" href="blog.html">Блог</a></li>
-<li class="header__item"><a class="header__link" href="index.html#about">О нас</a></li>
-<li class="header__item"><a class="header__link" href="index.html#contacts">Контакты</a></li>
-</ul>
+<header class="header">
+<div class="container header__inner"><a class="header__logo" href="index.html"><img class="header__logo-image" src="images/logo.svg" alt="Lenni Art"></a>
+<nav class="header__nav" id="header-nav" aria-label="Основная навигация"><a class="header__link" href="events.html">Мероприятия</a><a class="header__link" href="blog.html">Блог</a><a class="header__link" href="index.html#about">О нас</a><a class="header__link" href="index.html#contacts">Контакты</a>
 </nav>
-<button class="header__login" type="button">Войти</button>
-</div></header>
+<div class="header__actions"><button class="header__login" type="button" aria-label="Войти"><span class="header__login-text">Войти</span><svg class="header__user icon icon--user" aria-hidden="true"><use href="images/sprite.svg#user"></use></svg></button><button class="header__menu" type="button" aria-label="Меню" aria-expanded="false" aria-controls="header-nav"><svg class="icon icon--menu" aria-hidden="true"><use href="images/sprite.svg#menu"></use></svg></button>
+</div>
+</div>
+</header>
 
-<main class="main page__main" id="top">
-<section class="events-list" aria-labelledby="events-list-title">
-  <div class="events-list__inner">
-    <p class="events-list__eyebrow">Арт-пространство Lenni Art</p>
-    <h1 class="events-list__title" id="events-list-title">МЕРОПРИЯТИЯ</h1>
-    <p class="events-list__intro">Музыка, творческие встречи и события для тех, кто любит открывать новое.</p>
-    <a class="events-list__organize" href="#event-pp" data-popup-open="event-pp">Провести своё мероприятие</a>
-    <div class="events-list__grid">
-      <article class="event-card events-list__card" id="event-1">
-  <img class="event-card__image" src="images/event-1.svg" alt="Афиша: Собираемся и слушаем альбом Nirvana. Nirvana" loading="lazy">
-  <h2 class="event-card__title"><a class="event-card__title-link" href="event.html">Собираемся и слушаем альбом Nirvana. Nirvana</a></h2>
-  <p class="event-card__description">Это третий альбом группы, выпущенный после смерти Курта Кобейна, и первый, содержащий студийный материал.</p>
-  <p class="event-card__schedule"><time class="event-card__time" datetime="2026-12-07T18:00">07.12.2026 | начало 18:00</time></p>
-  <a class="event-card__more" href="event.html">Подробнее о мероприятии</a>
+<main class="main">
+<section class="listing container">
+<p class="breadcrumbs"><a class="page__link" href="index.html">Главная</a> / Мероприятия</p>
+<h1 class="section-title">МЕРОПРИЯТИЯ</h1>
+<div class="events__grid"><article class="event-card">
+<picture class="event-card__picture"><source class="event-card__source" media="(max-width: 599px)" srcset="images/nirvana-small.webp"><img class="event-card__image" src="images/nirvana.webp" alt="Собираемся и слушаем альбом Nirvana. Nirvana">
+</picture>
+<h3 class="event-card__title"><a class="event-card__link" href="events.html">Собираемся и слушаем альбом Nirvana. Nirvana</a></h3>
+<p class="event-card__description">Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.</p><time class="event-card__date">07.12.2026 | начало 18:00</time>
 </article>
 
-<article class="event-card events-list__card" id="event-2">
-  <img class="event-card__image" src="images/event-2.svg" alt="Афиша: Есть тема, нужно обсудить с HowStuffWorks" loading="lazy">
-  <h2 class="event-card__title">Есть тема, нужно обсудить с HowStuffWorks</h2>
-  <p class="event-card__description">Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.</p>
-  <p class="event-card__schedule"><time class="event-card__time" datetime="2026-12-14T18:30">14.12.2026 | начало 18:30</time></p>
-  <span class="event-card__hint">Анонс мероприятия</span>
+<article class="event-card">
+<picture class="event-card__picture"><source class="event-card__source" media="(max-width: 599px)" srcset="images/podcast-small.webp"><img class="event-card__image" src="images/podcast.webp" alt="Есть тема, нужно обсудить с HowStuffWorks">
+</picture>
+<h3 class="event-card__title"><a class="event-card__link" href="events.html">Есть тема, нужно обсудить с HowStuffWorks</a></h3>
+<p class="event-card__description">Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.</p><time class="event-card__date">14.12.2026 | начало 18:30</time>
 </article>
 
-<article class="event-card events-list__card" id="event-3">
-  <img class="event-card__image" src="images/event-3.svg" alt="Афиша: Вечер | The Best of Sade" loading="lazy">
-  <h2 class="event-card__title">Вечер | The Best of Sade</h2>
-  <p class="event-card__description">Музыка группы имеет эклектичный характер, сочетая в себе элементы музыки соул, джаза, ритм-блюза и фанка.</p>
-  <p class="event-card__schedule"><time class="event-card__time" datetime="2026-12-16T20:00">16.12.2026 | начало 20:00</time></p>
-  <span class="event-card__hint">Анонс мероприятия</span>
+<article class="event-card">
+<picture class="event-card__picture"><source class="event-card__source" media="(max-width: 599px)" srcset="images/sade-small.webp"><img class="event-card__image" src="images/sade.webp" alt="Вечер | The Best of Sade">
+</picture>
+<h3 class="event-card__title"><a class="event-card__link" href="event.html">Вечер | The Best of Sade</a></h3>
+<p class="event-card__description">Музыка группы имеет эклектичный характер, сочетая в себе элементы музыки соул, джаза, ритм-блюза и фанка.</p><time class="event-card__date">16.12.2026 | начало 20:00</time>
 </article>
 
+<article class="event-card">
+<picture class="event-card__picture"><source class="event-card__source" media="(max-width: 599px)" srcset="images/malevich-small.webp"><img class="event-card__image" src="images/malevich.webp" alt="Выставка Малевича в Томске">
+</picture>
+<h3 class="event-card__title"><a class="event-card__link" href="events.html">Выставка Малевича в Томске</a></h3>
+<p class="event-card__description">Это будет самая полная выставка с 1988 года, того времени, когда впервые заговорили о Малевиче. Экспозиция займёт два этажа павильона.</p><time class="event-card__date">23.12.2026 | начало 15:00</time>
+</article>
 
-    </div>
-  </div>
+<article class="event-card">
+<picture class="event-card__picture"><source class="event-card__source" media="(max-width: 599px)" srcset="images/tatler-small.webp"><img class="event-card__image" src="images/tatler.webp" alt="Мастер — класс по студийной съемке от Tatler">
+</picture>
+<h3 class="event-card__title"><a class="event-card__link" href="events.html">Мастер — класс по студийной съемке от Tatler</a></h3>
+<p class="event-card__description">Фотографы издания расскажут, как им удаётся создавать потрясающие кадры и что может испортить весь процесс.</p><time class="event-card__date">25.12.2026 | начало 13:00</time>
+</article>
+
+<article class="event-card">
+<picture class="event-card__picture"><source class="event-card__source" media="(max-width: 599px)" srcset="images/hatters-small.webp"><img class="event-card__image" src="images/hatters.webp" alt="Повеселимся на славу на концерте The Hatters">
+</picture>
+<h3 class="event-card__title"><a class="event-card__link" href="events.html">Повеселимся на славу на концерте The Hatters</a></h3>
+<p class="event-card__description">Российская джипси-фолк-рок группа, основанная в 2016 году в Санкт-Петербурге.</p><time class="event-card__date">27.12.2026 | начало 16:00</time>
+</article>
+</div><button class="show-more" type="button" aria-controls="events-status">Показать еще <span class="arrow"><svg class="icon icon--arrow icon--down" aria-hidden="true"><use href="images/sprite.svg#arrow"></use></svg></span></button>
+<p class="listing__status" id="events-status" role="status"></p>
 </section>
-<section class="events-table" aria-labelledby="events-table-title">
-  <div class="events-table__inner">
-    <h2 class="events-table__title" id="events-table-title">Расписание мероприятий</h2>
-    <p class="events-table__intro">Дата и время ближайших встреч в пространстве Lenni Art.</p>
-    <div class="events-table__scroll" tabindex="0" role="region" aria-label="Таблица расписания, можно прокручивать по горизонтали">
-      <table class="events-table__table">
-        <caption class="events-table__caption">Афиша на декабрь 2026 года</caption>
-        <thead class="events-table__head">
-          <tr class="events-table__row">
-            <th class="events-table__heading" scope="col">Дата</th>
-            <th class="events-table__heading" scope="col">Время</th>
-            <th class="events-table__heading" scope="col">Мероприятие</th>
-            <th class="events-table__heading" scope="col">Подробнее</th>
-          </tr>
-        </thead>
-        <tbody class="events-table__body">
-          <tr class="events-table__row">
-            <td class="events-table__cell"><time datetime="2026-12-07">07.12.2026</time></td>
-            <td class="events-table__cell"><time datetime="18:00">18:00</time></td>
-            <td class="events-table__cell">Собираемся и слушаем альбом Nirvana. Nirvana</td>
-            <td class="events-table__cell"><a class="events-table__link" href="event.html">О мероприятии</a></td>
-          </tr>
-          <tr class="events-table__row">
-            <td class="events-table__cell"><time datetime="2026-12-14">14.12.2026</time></td>
-            <td class="events-table__cell"><time datetime="18:30">18:30</time></td>
-            <td class="events-table__cell">Есть тема, нужно обсудить с HowStuffWorks</td>
-            <td class="events-table__cell">Анонс</td>
-          </tr>
-          <tr class="events-table__row">
-            <td class="events-table__cell"><time datetime="2026-12-16">16.12.2026</time></td>
-            <td class="events-table__cell"><time datetime="20:00">20:00</time></td>
-            <td class="events-table__cell">Вечер | The Best of Sade</td>
-            <td class="events-table__cell">Анонс</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
+<section class="services container" id="services">
+<h2 class="section-title">ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ</h2>
+<p class="services__intro">Перед запуском проекта, мы подготавливаем подробную смету и согласуем ее с клиентом. Убедившись, что все пожелания учтены и мы можем приступать к реализации проекта, начинается сложная, но интересная работа, результатом которой будет проведение вашего мероприятия на высшем уровне.</p>
+<table class="tariffs"><caption class="tariffs__caption">Тарифы дополнительных услуг</caption>
+<thead class="tariffs__head">
+<tr class="tariffs__row"><th class="tariffs__heading"></th><th class="tariffs__heading" scope="col">ТАРИФ «LIGHT»</th><th class="tariffs__heading" scope="col">ТАРИФ «PROMO»</th><th class="tariffs__heading" scope="col">ТАРИФ «ALL STARS»</th>
+</tr>
+</thead>
+<tbody class="tariffs__body">
+<tr class="tariffs__row"><th class="tariffs__heading" scope="row">Стоимость за час</th><td class="tariffs__cell">1 000 ₽</td><td class="tariffs__cell">3 000 ₽</td><td class="tariffs__cell">от 6 000 ₽</td>
+</tr>
+<tr class="tariffs__row"><th class="tariffs__heading" scope="row">Ведущий мероприятия</th><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td>
+</tr>
+<tr class="tariffs__row"><th class="tariffs__heading" scope="row">Фотосъемка</th><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td>
+</tr>
+<tr class="tariffs__row"><th class="tariffs__heading" scope="row">Видеосъемка</th><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td>
+</tr>
+<tr class="tariffs__row"><th class="tariffs__heading" scope="row">Организация питания</th><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td>
+</tr>
+<tr class="tariffs__row"><th class="tariffs__heading" scope="row">Декор</th><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td>
+</tr>
+<tr class="tariffs__row"><th class="tariffs__heading" scope="row">Звуковое сопровождение</th><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td>
+</tr>
+<tr class="tariffs__row"><th class="tariffs__heading" scope="row">Дополнительное освещение</th><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td>
+</tr>
+<tr class="tariffs__row"><th class="tariffs__heading" scope="row">Клининг</th><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__empty">—</span></td><td class="tariffs__cell"><span class="tariffs__check"><svg class="icon icon--check" aria-hidden="true"><use href="images/sprite.svg#check"></use></svg></span></td>
+</tr>
+</tbody>
+</table>
+<div class="actions">
+<p class="actions__prompt">Я ХОЧУ:</p>
+<div class="actions__buttons"><a class="button button--red" href="#event-pp" data-popup-open="event-pp">Провести мероприятие</a><a class="button" href="index.html#contacts">Стать арендатором</a>
+</div>
+</div>
+<div class="services__features">
+<article class="feature"><span class="feature__icon">●</span>
+<h3 class="feature__title">Цены</h3>
+<p class="feature__text">Цены, указанные на сайте носят информационный характер. Мы придерживаемся индивидуального подхода в работе с клиентом.</p>
+</article>
+<article class="feature"><span class="feature__icon">☎</span>
+<h3 class="feature__title">Контакты</h3>
+<p class="feature__text">Отдел организации мероприятий<br class="page__break">8 (3822) 90-72-56<br class="page__break">idat@tusur.ru</p>
+</article>
+<article class="feature"><span class="feature__icon">◆</span>
+<h3 class="feature__title">Преимущество</h3>
+<p class="feature__text">Мы имеем все возможности для того, чтобы помочь как малому бизнесу и молодым талантам, так и большим корпорациям и холдингам.</p>
+</article>
+</div>
 </section>
 </main>
-<footer class="footer page__footer"><div class="footer__inner">
-<p class="footer__slogan">Просто делайте, что нравится, а мы вам поможем.</p>
-<nav aria-label="Навигация в подвале" class="footer__nav">
-<ul class="footer__list">
-<li class="footer__item"><a class="footer__link" href="events.html">Календарь мероприятий</a></li>
-<li class="footer__item"><a class="footer__link" href="index.html#contacts">Провести мероприятие</a></li>
-<li class="footer__item"><a class="footer__link" href="index.html#contacts">Стать арендатором</a></li>
-<li class="footer__item"><a class="footer__link" href="index.html#about">Наши проекты</a></li>
-<li class="footer__item"><a class="footer__link" href="index.html#contacts">Контакты</a></li>
-</ul>
-</nav>
-<section aria-labelledby="subscribe-title" class="subscribe footer__subscribe">
-<h2 class="subscribe__title" id="subscribe-title">Подпишись и будь в курсе происходящего</h2>
-<form class="subscribe__form">
-<label class="subscribe__label" for="subscriber-email">Email</label>
-<input class="subscribe__input" id="subscriber-email" name="email" placeholder="Email" required="" type="email"/>
-<button class="subscribe__button" type="button">Подписаться</button>
-<p class="subscribe__agreement">
-<input class="subscribe__checkbox" id="personal-data" name="personal-data" required="" type="checkbox"/>
-<label class="subscribe__agreement-label" for="personal-data">Согласен на обработку персональных данных</label>
-</p>
-</form>
-</section>
-<p class="footer__socials">Социальные сети: ВКонтакте и другие площадки.</p>
-<p class="footer__copyright">© Millennials 2025</p>
-<p class="footer__legal">Политика конфиденциальности · Cookies</p>
-<p class="footer__credits">Создание и продвижение — Dignity</p>
-</div></footer>
-
-<!-- Задание 1.6: общий попап заявки на проведение мероприятия -->
-<div class="event-pp" id="event-pp" role="dialog" aria-modal="true" aria-labelledby="event-pp-title" aria-describedby="event-pp-intro" hidden>
-  <div class="event-pp__dialog" role="document">
-    <button class="event-pp__close" type="button" aria-label="Закрыть форму" data-popup-close>×</button>
-    <p class="event-pp__eyebrow">LENNI ART · ЗАЯВКА</p>
-    <h2 class="event-pp__title" id="event-pp-title">Провести мероприятие</h2>
-    <p class="event-pp__intro" id="event-pp-intro">Расскажите о своём событии. Это учебная форма: отправка заявки на сервер пока не настроена.</p>
-    <form class="event-pp__form" id="event-request-form" novalidate>
-      <label class="event-pp__field">
-        <span class="event-pp__label">Ваше имя <span aria-hidden="true">*</span></span>
-        <input class="event-pp__input" type="text" name="fullName" autocomplete="name" placeholder="Как к вам обращаться" required>
-      </label>
-      <label class="event-pp__field">
-        <span class="event-pp__label">Электронная почта <span aria-hidden="true">*</span></span>
-        <input class="event-pp__input" type="email" name="email" autocomplete="email" placeholder="name@example.com" required>
-      </label>
-      <label class="event-pp__field">
-        <span class="event-pp__label">Телефон <span aria-hidden="true">*</span></span>
-        <input class="event-pp__input" type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
-      </label>
-      <label class="event-pp__field">
-        <span class="event-pp__label">Формат мероприятия</span>
-        <select class="event-pp__input" name="eventType">
-          <option value="">Выберите формат</option>
-          <option value="concert">Концерт / музыкальная встреча</option>
-          <option value="lecture">Лекция / встреча</option>
-          <option value="exhibition">Выставка</option>
-          <option value="other">Другой формат</option>
-        </select>
-      </label>
-      <label class="event-pp__field event-pp__field--wide">
-        <span class="event-pp__label">Описание мероприятия <span aria-hidden="true">*</span></span>
-        <textarea class="event-pp__input event-pp__textarea" name="description" rows="4" placeholder="Расскажите о вашей идее" required></textarea>
-      </label>
-      <label class="event-pp__consent event-pp__field--wide">
-        <input class="event-pp__checkbox" type="checkbox" name="consent" required>
-        <span class="event-pp__consent-text">Согласен(на) на обработку персональных данных для обработки заявки</span>
-      </label>
-      <div class="event-pp__actions event-pp__field--wide">
-        <button class="event-pp__submit" type="submit">Отправить заявку</button>
-        <p class="event-pp__status" role="status" aria-live="polite"></p>
-      </div>
-    </form>
-  </div>
+<footer class="footer">
+<div class="container footer__inner">
+<div class="footer__line">
 </div>
+<nav class="footer__nav"><a class="footer__link" href="events.html">Календарь мероприятий</a><a class="footer__link" href="index.html#event-pp" data-popup-open="event-pp">Провести мероприятие</a><a class="footer__link" href="index.html#contacts">Стать арендатором</a><a class="footer__link" href="index.html#about">Наши проекты</a><a class="footer__link" href="index.html#contacts">Контакты</a>
+</nav>
+<form class="subscribe"><label class="subscribe__title" for="email-footer">Подпишись и будь в курсе происходящего</label>
+<div class="subscribe__row"><input class="subscribe__input" id="email-footer" type="email" placeholder="Email" required><button class="subscribe__button">Подписаться</button>
+</div><label class="subscribe__agreement"><input class="subscribe__checkbox" type="checkbox" required> Согласен на обработку персональных данных</label>
+<p class="subscribe__status" role="status"></p>
+</form>
+<div class="footer__legal">
+<p class="footer__copyright">© Millennials 2025</p><span class="footer__policy">Политика конфиденциальности　 Cookies</span>
+</div>
+<div class="footer__socials"><span class="footer__social"><img class="page__image" src="images/vk.png" alt="ВКонтакте"></span><span class="footer__social"><img class="page__image" src="images/max.svg" alt="Социальная сеть"></span>
+</div>
+<p class="footer__credits">Создание и продвижение <strong class="footer__brand">Dignity</strong></p>
+</div>
+</footer>
+
+<div class="event-pp" id="event-pp" role="dialog" aria-modal="true" aria-labelledby="event-pp-title" hidden>
+<div class="event-pp__dialog">
+<h2 class="event-pp__title" id="event-pp-title">ЗАПОЛНИТЕ ФОРМУ<br class="event-pp__break">И МЫ ПОДБЕРЕМ ПЛОЩАДКУ</h2><button class="event-pp__close" type="button" data-popup-close aria-label="Закрыть"><svg class="icon icon--close" aria-hidden="true"><use href="images/sprite.svg#close"></use></svg></button>
+<form class="event-pp__form" id="event-request-form">
+<fieldset class="event-pp__types"><legend class="event-pp__label">Формат мероприятия:</legend><label class="event-pp__radio"><input class="event-pp__control" type="radio" name="format" value="0" > Мастер-класс/семинар</label><label class="event-pp__radio"><input class="event-pp__control" type="radio" name="format" value="1" checked> Концерт/выступление</label><label class="event-pp__radio"><input class="event-pp__control" type="radio" name="format" value="2" > Выставка/показ</label><label class="event-pp__radio"><input class="event-pp__control" type="radio" name="format" value="3" > Другое</label>
+</fieldset>
+<div class="event-pp__plan"><label class="event-pp__field"><strong class="event-pp__strong">Планируемое количество посетителей:</strong><select class="event-pp__input" name="visitors"><option class="event-pp__option">до 20 человек</option><option class="event-pp__option">от 20 до 100 человек</option><option class="event-pp__option">от 100 до 500 человек</option><option class="event-pp__option">более 500 человек</option></select></label>
+<fieldset class="event-pp__dates"><legend class="event-pp__label">Дата проведения:</legend>
+<div class="event-pp__date-row"><input class="event-pp__input" name="day" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" placeholder="ДД" aria-label="День" required><input class="event-pp__input" name="month" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" placeholder="ММ" aria-label="Месяц" required><input class="event-pp__input" name="year" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="ГГГГ" aria-label="Год" required>
+</div>
+</fieldset>
+</div>
+<h3 class="event-pp__wide">Контактные данные:</h3><label class="event-pp__field">Имя*<input class="event-pp__input" type="text" name="name" placeholder="Имя" required></label><label class="event-pp__field">Фамилия*<input class="event-pp__input" type="text" name="surname" placeholder="Фамилия" required></label><label class="event-pp__field">Телефон*<input class="event-pp__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></label><label class="event-pp__field">Email*<input class="event-pp__input" type="email" name="email" placeholder="Email" required></label><label class="event-pp__field event-pp__wide"><strong class="event-pp__strong">Есть пожелания? Напишите нам:</strong><textarea class="event-pp__input event-pp__textarea" name="message"></textarea></label><label class="event-pp__wide event-pp__consent"><input class="event-pp__control" type="checkbox" required> Я соглашаюсь с пользовательским соглашением и с политикой использования персональных данных</label><button class="button" type="submit">Отправить</button><button class="event-pp__cancel" type="button" data-popup-close>Закрыть</button>
+<p class="event-pp__status event-pp__wide" role="status"></p>
+</form>
+</div>
+</div>
+
 <script src="js/main.js" defer></script>
 </body>
 </html>

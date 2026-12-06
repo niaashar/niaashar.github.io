@@ -1,45 +1,17 @@
-<!-- Задание 1.6: общий попап заявки на проведение мероприятия -->
-<div class="event-pp" id="event-pp" role="dialog" aria-modal="true" aria-labelledby="event-pp-title" aria-describedby="event-pp-intro" hidden>
-  <div class="event-pp__dialog" role="document">
-    <button class="event-pp__close" type="button" aria-label="Закрыть форму" data-popup-close>×</button>
-    <p class="event-pp__eyebrow">LENNI ART · ЗАЯВКА</p>
-    <h2 class="event-pp__title" id="event-pp-title">Провести мероприятие</h2>
-    <p class="event-pp__intro" id="event-pp-intro">Расскажите о своём событии. Это учебная форма: отправка заявки на сервер пока не настроена.</p>
-    <form class="event-pp__form" id="event-request-form" novalidate>
-      <label class="event-pp__field">
-        <span class="event-pp__label">Ваше имя <span aria-hidden="true">*</span></span>
-        <input class="event-pp__input" type="text" name="fullName" autocomplete="name" placeholder="Как к вам обращаться" required>
-      </label>
-      <label class="event-pp__field">
-        <span class="event-pp__label">Электронная почта <span aria-hidden="true">*</span></span>
-        <input class="event-pp__input" type="email" name="email" autocomplete="email" placeholder="name@example.com" required>
-      </label>
-      <label class="event-pp__field">
-        <span class="event-pp__label">Телефон <span aria-hidden="true">*</span></span>
-        <input class="event-pp__input" type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
-      </label>
-      <label class="event-pp__field">
-        <span class="event-pp__label">Формат мероприятия</span>
-        <select class="event-pp__input" name="eventType">
-          <option value="">Выберите формат</option>
-          <option value="concert">Концерт / музыкальная встреча</option>
-          <option value="lecture">Лекция / встреча</option>
-          <option value="exhibition">Выставка</option>
-          <option value="other">Другой формат</option>
-        </select>
-      </label>
-      <label class="event-pp__field event-pp__field--wide">
-        <span class="event-pp__label">Описание мероприятия <span aria-hidden="true">*</span></span>
-        <textarea class="event-pp__input event-pp__textarea" name="description" rows="4" placeholder="Расскажите о вашей идее" required></textarea>
-      </label>
-      <label class="event-pp__consent event-pp__field--wide">
-        <input class="event-pp__checkbox" type="checkbox" name="consent" required>
-        <span class="event-pp__consent-text">Согласен(на) на обработку персональных данных для обработки заявки</span>
-      </label>
-      <div class="event-pp__actions event-pp__field--wide">
-        <button class="event-pp__submit" type="submit">Отправить заявку</button>
-        <p class="event-pp__status" role="status" aria-live="polite"></p>
-      </div>
-    </form>
-  </div>
+<div class="event-pp" id="event-pp" role="dialog" aria-modal="true" aria-labelledby="event-pp-title" hidden>
+<div class="event-pp__dialog">
+<h2 class="event-pp__title" id="event-pp-title">ЗАПОЛНИТЕ ФОРМУ<br class="event-pp__break">И МЫ ПОДБЕРЕМ ПЛОЩАДКУ</h2><button class="event-pp__close" type="button" data-popup-close aria-label="Закрыть"><svg class="icon icon--close" aria-hidden="true"><use href="images/sprite.svg#close"></use></svg></button>
+<form class="event-pp__form" id="event-request-form">
+<fieldset class="event-pp__types"><legend class="event-pp__label">Формат мероприятия:</legend><label class="event-pp__radio"><input class="event-pp__control" type="radio" name="format" value="0" > Мастер-класс/семинар</label><label class="event-pp__radio"><input class="event-pp__control" type="radio" name="format" value="1" checked> Концерт/выступление</label><label class="event-pp__radio"><input class="event-pp__control" type="radio" name="format" value="2" > Выставка/показ</label><label class="event-pp__radio"><input class="event-pp__control" type="radio" name="format" value="3" > Другое</label>
+</fieldset>
+<div class="event-pp__plan"><label class="event-pp__field"><strong class="event-pp__strong">Планируемое количество посетителей:</strong><select class="event-pp__input" name="visitors"><option class="event-pp__option">до 20 человек</option><option class="event-pp__option">от 20 до 100 человек</option><option class="event-pp__option">от 100 до 500 человек</option><option class="event-pp__option">более 500 человек</option></select></label>
+<fieldset class="event-pp__dates"><legend class="event-pp__label">Дата проведения:</legend>
+<div class="event-pp__date-row"><input class="event-pp__input" name="day" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" placeholder="ДД" aria-label="День" required><input class="event-pp__input" name="month" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" placeholder="ММ" aria-label="Месяц" required><input class="event-pp__input" name="year" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="ГГГГ" aria-label="Год" required>
+</div>
+</fieldset>
+</div>
+<h3 class="event-pp__wide">Контактные данные:</h3><label class="event-pp__field">Имя*<input class="event-pp__input" type="text" name="name" placeholder="Имя" required></label><label class="event-pp__field">Фамилия*<input class="event-pp__input" type="text" name="surname" placeholder="Фамилия" required></label><label class="event-pp__field">Телефон*<input class="event-pp__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></label><label class="event-pp__field">Email*<input class="event-pp__input" type="email" name="email" placeholder="Email" required></label><label class="event-pp__field event-pp__wide"><strong class="event-pp__strong">Есть пожелания? Напишите нам:</strong><textarea class="event-pp__input event-pp__textarea" name="message"></textarea></label><label class="event-pp__wide event-pp__consent"><input class="event-pp__control" type="checkbox" required> Я соглашаюсь с пользовательским соглашением и с политикой использования персональных данных</label><button class="button" type="submit">Отправить</button><button class="event-pp__cancel" type="button" data-popup-close>Закрыть</button>
+<p class="event-pp__status event-pp__wide" role="status"></p>
+</form>
+</div>
 </div>

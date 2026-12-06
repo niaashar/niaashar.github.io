@@ -1,12 +1,8 @@
-<header class="header page__header"><div class="header__inner">
-<a aria-label="Lenni Art — на главную" class="header__logo" href="index.html"><span class="header__logo-first">LENNI</span><span class="header__logo-second">ART</span></a>
-<nav aria-label="Основная навигация" class="header__nav">
-<ul class="header__list">
-<li class="header__item"><a class="header__link" href="events.html">Мероприятия</a></li>
-<li class="header__item"><a class="header__link" href="blog.html">Блог</a></li>
-<li class="header__item"><a class="header__link" href="index.html#about">О нас</a></li>
-<li class="header__item"><a class="header__link" href="index.html#contacts">Контакты</a></li>
-</ul>
+<header class="header">
+<div class="container header__inner"><a class="header__logo" href="index.html"><img class="header__logo-image" src="images/logo.svg" alt="Lenni Art"></a>
+<nav class="header__nav" id="header-nav" aria-label="Основная навигация"><a class="header__link" href="events.html">Мероприятия</a><a class="header__link" href="blog.html">Блог</a><a class="header__link" href="index.html#about">О нас</a><a class="header__link" href="index.html#contacts">Контакты</a>
 </nav>
-<button class="header__login" type="button">Войти</button>
-</div></header>
+<div class="header__actions"><button class="header__login" type="button" aria-label="Войти"><span class="header__login-text">Войти</span><svg class="header__user icon icon--user" aria-hidden="true"><use href="images/sprite.svg#user"></use></svg></button><button class="header__menu" type="button" aria-label="Меню" aria-expanded="false" aria-controls="header-nav"><svg class="icon icon--menu" aria-hidden="true"><use href="images/sprite.svg#menu"></use></svg></button>
+</div>
+</div>
+</header>

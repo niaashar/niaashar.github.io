@@ -1,5 +1,8 @@
-<article class="blog-card @@contextClass">
-  <p class="blog-card__date"><time class="blog-card__time" datetime="@@datetime">@@date</time></p>
-  <@@heading class="blog-card__title">@@title</@@heading>
-  <p class="blog-card__description">@@description</p>
+<article class="blog-card">
+<picture class="blog-card__picture"><source class="blog-card__source" media="(max-width: 599px)" srcset="images/@@small"><img class="blog-card__image" src="images/@@image" alt="@@title">
+</picture>
+<div class="blog-card__body"><time class="blog-card__date">@@date</time>
+<h3 class="blog-card__title">@@title</h3>
+<p class="blog-card__description">@@description</p>
+</div><a class="blog-card__arrow arrow" href="blog.html" aria-label="Читать статью"><svg class="icon icon--arrow" aria-hidden="true"><use href="images/sprite.svg#arrow"></use></svg></a>
 </article>
