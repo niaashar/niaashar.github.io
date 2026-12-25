@@ -1,0 +1,42 @@
+/* На остальных страницах сетка карточек остаётся без изменений. */
+.events__slider.swiper .events__grid--home {
+  gap: 0;
+  overflow: visible;
+  scroll-snap-type: none;
+}
+
+.events__slider.swiper .swiper-slide {
+  flex: 0 0 auto;
+  height: auto;
+  scroll-snap-align: none;
+}
+
+.contacts__map {
+  min-width: 0;
+}
+
+.contacts__map-fallback {
+  display: block;
+  width: 100%;
+}
+
+.contacts__map-canvas {
+  height: clamp(240px, 33vw, 430px);
+  background: #e7e4df url("../images/map.webp") center / cover no-repeat;
+  isolation: isolate;
+}
+
+.contacts__map [hidden] {
+  display: none;
+}
+
+.contacts__map-link,
+.contacts__map-status {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.contacts__map-link {
+  text-decoration: underline;
+}

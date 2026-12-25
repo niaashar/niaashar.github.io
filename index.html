@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Арт-пространство — Lenni Art</title><link rel="stylesheet" href="styles/styles.css">
+<link rel="stylesheet" href="vendor/swiper/swiper-bundle.min.css">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 </head>
 <body class="page">
 <header class="header">
@@ -42,7 +44,7 @@
 <section class="events">
 <div class="container">
 <h2 class="section-title">МЕРОПРИЯТИЯ</h2>
-<div class="events__grid events__grid--home"><article class="event-card">
+<div class="events__slider" id="home-events" aria-label="Слайдер мероприятий"><div class="events__grid events__grid--home"><article class="event-card">
 <picture class="event-card__picture"><source class="event-card__source" media="(max-width: 599px)" srcset="images/nirvana-small.webp"><img class="event-card__image" src="images/nirvana.webp" alt="Собираемся и слушаем альбом Nirvana. Nirvana">
 </picture>
 <h3 class="event-card__title"><a class="event-card__link" href="events.html">Собираемся и слушаем альбом Nirvana. Nirvana</a></h3>
@@ -83,8 +85,8 @@
 <h3 class="event-card__title"><a class="event-card__link" href="events.html">Повеселимся на славу на концерте The Hatters</a></h3>
 <p class="event-card__description">Российская джипси-фолк-рок группа, основанная в 2016 году в Санкт-Петербурге.</p><time class="event-card__date">27.12.2026 | начало 16:00</time>
 </article>
-</div>
-<div class="events__arrows"><button class="arrow" data-scroll="-1" aria-label="Назад"><svg class="icon icon--arrow icon--left" aria-hidden="true"><use href="images/sprite.svg#arrow"></use></svg></button><span class="page__text">— — —</span><button class="arrow" data-scroll="1" aria-label="Вперёд"><svg class="icon icon--arrow" aria-hidden="true"><use href="images/sprite.svg#arrow"></use></svg></button>
+</div></div>
+<div class="events__arrows"><button class="arrow" type="button" data-scroll="-1" aria-controls="home-events" aria-label="Назад"><svg class="icon icon--arrow icon--left" aria-hidden="true"><use href="images/sprite.svg#arrow"></use></svg></button><span class="page__text" aria-hidden="true">— — —</span><button class="arrow" type="button" data-scroll="1" aria-controls="home-events" aria-label="Вперёд"><svg class="icon icon--arrow" aria-hidden="true"><use href="images/sprite.svg#arrow"></use></svg></button>
 </div><a class="more" href="events.html">Смотреть все</a>
 </div>
 </section>
@@ -131,7 +133,12 @@
 </div>
 <div class="contacts__item"><span class="contacts__icon contacts__star">★</span>
 <div class="contacts__info">Отдел мероприятий<br class="page__break"><a class="page__link" href="tel:+73822907256">8 (3822) 90-72-56</a><br class="page__break">idat@tusur.ru</div>
-</div></address><img class="contacts__map" src="images/map.webp" alt="Карта расположения Lenni Art">
+</div></address><div class="contacts__map">
+<img class="contacts__map-fallback" src="images/map.webp" alt="Схема проезда к Lenni Art">
+<div class="contacts__map-canvas" id="lenni-map" aria-label="Карта: Томск, Красноармейская, 146" hidden></div>
+<p class="contacts__map-status" id="lenni-map-status" role="status" hidden></p>
+<a class="contacts__map-link" href="https://www.openstreetmap.org/?mlat=56.454001&amp;mlon=84.978389#map=17/56.454001/84.978389">Открыть карту отдельно</a>
+</div>
 </div>
 </div>
 </section>
@@ -175,6 +182,9 @@
 </div>
 </div>
 
+<script src="vendor/swiper/swiper-bundle.min.js" defer></script>
+<script src="vendor/leaflet/leaflet.js" defer></script>
 <script src="js/main.js" defer></script>
+<script src="js/home.js" defer></script>
 </body>
 </html>

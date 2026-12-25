@@ -113,23 +113,6 @@ if (booking) {
   updateTotal();
 }
 
-// Листание мероприятий
-const cards = document.querySelector('.events__grid--home');
-if (cards) {
-  const arrows = document.querySelectorAll('[data-scroll]');
-  function updateArrows() {
-    arrows[0].disabled = cards.scrollLeft <= 1;
-    arrows[1].disabled = cards.scrollLeft + cards.clientWidth >= cards.scrollWidth - 2;
-  }
-  arrows.forEach(button => button.addEventListener('click', () => {
-    const first = cards.querySelector('.event-card');
-    const gap = parseFloat(getComputedStyle(cards).columnGap) || 0;
-    cards.scrollBy({left: Number(button.dataset.scroll) * (first.offsetWidth + gap), behavior: 'smooth'});
-  }));
-  cards.addEventListener('scroll', updateArrows);
-  window.addEventListener('resize', updateArrows);
-  updateArrows();
-}
 const showMore = document.querySelector('.show-more');
 if (showMore) showMore.addEventListener('click', () => {
   document.querySelector('#events-status').textContent = 'Все мероприятия показаны.';

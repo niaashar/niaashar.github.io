@@ -15,5 +15,9 @@
     "gulp-file-include": "^2.3.0",
     "gulp-less": "^5.0.0",
     "less": "^4.2.0"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "swiper": "12.2.0"
   }
 }

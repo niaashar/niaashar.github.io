@@ -20,7 +20,29 @@ export function assets() {
     .pipe(dest('.'));
 }
 
-export const build = parallel(html, styles, assets);
+function swiperAssets() {
+  return src([
+    'node_modules/swiper/swiper-bundle.min.js',
+    'node_modules/swiper/swiper-bundle.min.css',
+    'node_modules/swiper/swiper-bundle.min.js.map',
+    'node_modules/swiper/LICENSE'
+  ], { encoding: false }).pipe(dest('vendor/swiper'));
+}
+
+function leafletAssets() {
+  return src([
+    'node_modules/leaflet/dist/leaflet.js',
+    'node_modules/leaflet/dist/leaflet.js.map',
+    'node_modules/leaflet/dist/leaflet.css',
+    'node_modules/leaflet/dist/images/**/*'
+  ], { base: 'node_modules/leaflet/dist', encoding: false }).pipe(dest('vendor/leaflet'));
+}
+
+function leafletLicense() {
+  return src('node_modules/leaflet/LICENSE', { encoding: false }).pipe(dest('vendor/leaflet'));
+}
+
+export const build = parallel(html, styles, assets, swiperAssets, leafletAssets, leafletLicense);
 
 function watchFiles(done) {
   watch(['src/*.html', 'src/partials/**/*.html', 'src/html/**/*.html'], html);
